@@ -117,4 +117,3 @@ List of custom attributes in this plugin.
 * example:
   - `"custom sentry rocket model"	"models/buildables/test_sentry3_rockey.mdl"`
 * Can be applied to any weapon.
-```
