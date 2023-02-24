@@ -107,7 +107,7 @@ List of custom attributes in this plugin.
 ## `engineer dispenser build rate multiplier`
 * Multiply Dispenser's build rate.
 * Attribute Value is any float number except 1.0 and negative.
-* example"
+* example:
   - `"engineer dispenser build rate multiplier"	"3.0"`
 * Applicable to PDA(build).
 
@@ -117,3 +117,10 @@ List of custom attributes in this plugin.
 * example:
   - `"custom sentry rocket model"	"models/buildables/test_sentry3_rockey.mdl"`
 * Can be applied to any weapon.
+
+## `dispenser healrate multiplier`
+* Multiply Dispenser's healrate.
+* Attribute value is any float number except 1.0.
+* example:
+  - `"dispenser healrate multiplier" "0.0"`
+* Applicable to PDA(build).
