@@ -124,3 +124,13 @@ List of custom attributes in this plugin.
 * example:
   - `"dispenser healrate multiplier" "0.0"`
 * Applicable to PDA(build).
+* note:
+```
+float g_flDispenserHealRates[4] = 
+{
+	0,
+	10.0,
+	15.0,
+	20.0
+};
+```
