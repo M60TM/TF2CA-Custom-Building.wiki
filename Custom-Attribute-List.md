@@ -103,10 +103,11 @@ List of custom attributes in this plugin.
 * example:
   - `"building upgrade cost"	"sentry=1 sentry1=250 sentry2=500 sentry3=750"`
 * Applicable to melee weapons.
+* note: I tried to hook CBaseObject::GetUpgradeMetalRequired(), but I can't get valid return.
 
 ## `engineer dispenser build rate multiplier`
 * Multiply Dispenser's build rate.
-* Attribute Value is any float number except 1.0 and negative.
+* Attribute Value is any positive float number except 1.0.
 * example:
   - `"engineer dispenser build rate multiplier"	"3.0"`
 * Can be applied to any weapon.
@@ -120,7 +121,7 @@ List of custom attributes in this plugin.
 
 ## `dispenser healrate multiplier`
 * Multiply Dispenser's healrate.
-* Attribute value is any float number except 1.0.
+* Attribute value is any positive float number except 1.0.
 * example:
   - `"dispenser healrate multiplier" "0.0"`
 * Can be applied to any weapon.
