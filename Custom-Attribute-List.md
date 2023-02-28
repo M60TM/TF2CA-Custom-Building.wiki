@@ -71,14 +71,14 @@ List of custom attributes in this plugin.
 * Attribute Value is float number.
 * example:
   - `"mod sentry cost" "1.2"`
-* Can be applied to PDA(build).
+* Can be applied to any weapon.
 
 ## `mod dispenser cost`
 * Adjust Dispenser build cost.
 * Attribute Value is float number.
 * example:
   - `"mod dispenser cost" "0.5"`
-* Can be applied to PDA(build).
+* Can be applied to any weapon.
 
 ## `override building health`
 * Sets building maximum health.
@@ -109,7 +109,7 @@ List of custom attributes in this plugin.
 * Attribute Value is any float number except 1.0 and negative.
 * example:
   - `"engineer dispenser build rate multiplier"	"3.0"`
-* Applicable to PDA(build).
+* Can be applied to any weapon.
 
 ## `custom sentry rocket model`
 * Override Default Sentry Gun's rocket model.
@@ -123,7 +123,7 @@ List of custom attributes in this plugin.
 * Attribute value is any float number except 1.0.
 * example:
   - `"dispenser healrate multiplier" "0.0"`
-* Applicable to PDA(build).
+* Can be applied to any weapon.
 * note:
 ```
 float g_flDispenserHealRates[4] = 
