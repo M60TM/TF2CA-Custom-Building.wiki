@@ -20,11 +20,14 @@ List of custom attributes in this plugin.
 
 ## `custom dispenser model`
 * Override Default dispenser's model.
-* Attribute value is prefixed model path. Look example.
+* Attribute value are prefixed model path or full model path. Look example.
 * example:
   - `"custom dispenser model"	"models/buildables/mini_dispenser"`
+  - `"custom dispenser model"	"models/buildables/mini_dispenser.mdl"`
 * Can be applied to any weapon.
 * note:
+  - If `_lv2.mdl` or `_lv3.mdl` model don't exist, `_lv1.mdl` will be applied.
+  - If `_lv2_light.mdl` or `_lv3_light.mdl` model don't exist, `_lv1_light.mdl` will be applied.
 ```
 #define DISPENSER_BLUEPRINT_MODEL  "models/buildables/dispenser_blueprint.mdl"
 #define DISPENSER_LV1_LIGHT_MODEL        "models/buildables/dispenser_light.mdl"
@@ -39,7 +42,8 @@ List of custom attributes in this plugin.
 * Override Default sentry gun's model.
 * Attribute value is prefixed model path. Look example.
 * example:
-  - `"custom sentry model" "models/buildables/test"`
+  - `"custom sentry model"	"models/buildables/test"`
+  - `"custom sentry model"	"models/buildables/test.mdl"`
 * Can be applied to any weapon.
 * note:
 ```
@@ -59,6 +63,7 @@ List of custom attributes in this plugin.
   - `"custom sentry model" "models/buildables/test"`
 * Can be applied to any weapon.
 * note:
+  - If `_blueprint_enter.mdl` or `_blueprint_exit.mdl` don't exist, `_blueprint.mdl` will be applied.
 ```
 #define TELEPORTER_BLUEPRINT_ENTER_MODEL  "models/buildables/teleporter_blueprint_enter.mdl"
 #define TELEPORTER_BLUEPRINT_EXIT_MODEL        "models/buildables/teleporter_blueprint_exit.mdl"
