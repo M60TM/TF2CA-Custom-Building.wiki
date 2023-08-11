@@ -27,15 +27,16 @@ List of custom building type in this plugin.
 ```
 
 ## `build amplifier`
-- Provided by `cwa_amp_rewrite.smx`.
+- Provided by `amp_rewrite.smx`.
 - Give mini-crit to all patient.
 - Remove the condition when patient isn't healed by dispenser.
+- If you got mini-crit from othey resource, dispenser will not remove mini-crit to you.
 - Can be applied to Dispenser.
 ### Dependency
 - [TF2Utils](https://github.com/nosoop/SM-TFUtils)
 
 ## `build speed pad`
-- Provided by `cwa_speedpad.smx`.
+- Provided by `speedpad.smx`.
 - Convert Teleporter to Speed Pad.
 - Give speed boost to Speed Pad user.
 - Can be applied to Teleporter.
