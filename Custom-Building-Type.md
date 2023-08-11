@@ -30,7 +30,7 @@ List of custom building type in this plugin.
 - Provided by `amp_rewrite.smx`.
 - Give mini-crit to all patient.
 - Remove the condition when patient isn't healed by dispenser.
-- If you got mini-crit from othey resource, dispenser will not remove mini-crit to you.
+- If you got mini-crit from other resource, dispenser will not remove mini-crit to you.
 - Can be applied to Dispenser.
 ### Dependency
 - [TF2Utils](https://github.com/nosoop/SM-TFUtils)
